@@ -1,0 +1,2404 @@
+{
+  "RECORDS": [
+    {
+      "defect_id": "SYN-S0001",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E007 冷却器",
+      "defect_description": "SYN-E007 现场检查发现进出口温差偏小，请确认原因",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0002",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E014 换热器",
+      "defect_description": "SYN-E014 现场观察到法兰接缝处有水迹",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0003",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E015 预热器",
+      "defect_description": "SYN-E015 运行期间外包护板开裂",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0004",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V003 旁路调节阀",
+      "defect_description": "SYN-V003 复查时阀杆周围出现湿痕。_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0005",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P010 循环水泵",
+      "defect_description": "SYN-P010 现场检查发现轴承座附近噪声增大，建议复查",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0006",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I010 压力变送器",
+      "defect_description": "SYN-I010 当班人员发现仪表输出突然中断。",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0007",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E013 冷却器",
+      "defect_description": "SYN-E013 当班人员发现出口温度未达到要求，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0008",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M002 循环泵电机",
+      "defect_description": "SYN-M002 巡检时电机外壁过热，建议复查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0009",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P015 小型离心泵",
+      "defect_description": "SYN-P015 复查时密封压盖下面有水迹，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0010",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I012 液位变送器",
+      "defect_description": "SYN-I012 运行期间表头显示区一片黑，请安排处理",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0011",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E001 冷却器",
+      "defect_description": "SYN-E001 现场检查发现入口垫片下方有液滴。",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0012",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P008 清水泵",
+      "defect_description": "SYN-P008 巡检时泵轴附近有细小液滴。",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0013",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I002 温度变送器",
+      "defect_description": "SYN-I002 复查时表头显示区一片黑，请安排处理",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0014",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E013 冷却器",
+      "defect_description": "SYN-E013 例行检查时流量不变时阻力升高。",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0015",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P006 小型离心泵",
+      "defect_description": "  SYN-P006 巡检时泵端轴承过热，请确认原因  ",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0016",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M009 输送机电机",
+      "defect_description": "SYN-M009 运行期间合闸后电机未启动，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0017",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V009 旁路调节阀",
+      "defect_description": "SYN-V009 巡检时关到底仍有介质通过，建议复查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0018",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V004 回水调节阀",
+      "defect_description": "SYN-V004 现场检查发现就地开度与远传值不一致，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0019",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I006 液位变送器",
+      "defect_description": "  SYN-I006 现场观察到仪表显示不稳定，请检查  ",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0020",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I015 液位变送器",
+      "defect_description": "SYN-I015 现场检查发现现场示值比参考表高，请检查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0021",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M011 循环泵电机",
+      "defect_description": "SYN-M011 交班前电机启动没有响应",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0022",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V015 旁路调节阀",
+      "defect_description": "SYN-V015 例行检查时阀位反馈滞后于行程，请检查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0023",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E014 换热器",
+      "defect_description": "SYN-E014 当班人员发现进出口压力差明显增大。",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0024",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M010 风机电机",
+      "defect_description": "SYN-M010 现场观察到启动命令发出后转子不动，请确认原因",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0025",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V011 供水切断阀",
+      "defect_description": "SYN-V011 运行期间阀位指示偏高，请检查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0026",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M004 风机电机",
+      "defect_description": "SYN-M004 运行期间电机底脚抖动明显，建议复查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0027",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I011 温度变送器",
+      "defect_description": "SYN-I011 现场观察到现场屏幕不亮，请核实",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0028",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V015 旁路调节阀",
+      "defect_description": "SYN-V015 交班前阀杆根部有水珠，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0029",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V015 旁路调节阀",
+      "defect_description": "SYN-V015 交班前全关后出口还有水流，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0030",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V002 供水切断阀",
+      "defect_description": "SYN-V002 现场检查发现阀门关闭后下游压力继续升高，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0031",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P011 清水泵",
+      "defect_description": "SYN-P011 现场检查发现轴承箱内发出杂音，请检查_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0032",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V011 供水切断阀",
+      "defect_description": "SYN-V011 例行检查时压盖处缓慢渗水，建议复查_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0033",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P012 小型离心泵",
+      "defect_description": "SYN-P012 当班人员发现轴封位置往外渗水，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0034",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P007 循环水泵",
+      "defect_description": "SYN-P007 巡检时驱动端有沙沙声，请检查",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0035",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E006 预热器",
+      "defect_description": "  SYN-E006 现场检查发现筒体保温层局部脱落，请确认原因  ",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0036",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P013 循环水泵",
+      "defect_description": "SYN-P013 当班人员发现泵壳晃动明显，请安排处理",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0037",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M012 输送机电机",
+      "defect_description": "SYN-M012 例行检查时机座振动变大。",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0038",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P002 清水泵",
+      "defect_description": "SYN-P002 当班人员发现机体运行时摆动，请核实",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0039",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P004 循环水泵",
+      "defect_description": "SYN-P004 现场观察到轴承室温度持续走高，请安排处理",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0040",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E002 换热器",
+      "defect_description": "SYN-E002 运行期间外层保温有缺口，请核实",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0041",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P014 清水泵",
+      "defect_description": "SYN-P014 例行检查时轴承室温度持续走高，请安排处理",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0042",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V013 回水调节阀",
+      "defect_description": "SYN-V013 例行检查时阀杆周围出现湿痕，建议复查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0043",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V013 回水调节阀",
+      "defect_description": "SYN-V013 复查时开阀时中途卡住，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0044",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E014 换热器",
+      "defect_description": "SYN-E014 运行期间同等流量下换热量下降，请确认原因",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0045",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E005 换热器",
+      "defect_description": "SYN-E005 当班人员发现入口压力增加而出口压力下降，请检查",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0046",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E003 预热器",
+      "defect_description": "SYN-E003 运行期间入口法兰有水滴，请核实_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0047",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V006 旁路调节阀",
+      "defect_description": "  SYN-V006 现场观察到压盖处缓慢渗水。  ",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0048",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P012 小型离心泵",
+      "defect_description": "SYN-P012 现场观察到驱动端有沙沙声，请安排处理",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0049",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M013 风机电机",
+      "defect_description": "SYN-M013 现场观察到收到启动信号后仍静止，请核实",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0050",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M014 循环泵电机",
+      "defect_description": "SYN-M014 交班前电机底脚抖动明显",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0051",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V007 回水调节阀",
+      "defect_description": "SYN-V007 现场观察到开度指示与阀杆位置不符，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0052",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V012 旁路调节阀",
+      "defect_description": "SYN-V012 例行检查时启闭过程有明显阻力。",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0053",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V009 旁路调节阀",
+      "defect_description": "SYN-V009 运行期间阀杆密封处有液滴，建议复查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0054",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I003 液位变送器",
+      "defect_description": "SYN-I003 巡检时示值和对照仪表有固定偏差，建议复查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0055",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V005 供水切断阀",
+      "defect_description": "SYN-V005 现场检查发现全关后出口还有水流，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0056",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P001 循环水泵",
+      "defect_description": "SYN-P001 交班前泵脚能感觉到抖动，请确认原因",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0057",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P005 清水泵",
+      "defect_description": "SYN-P005 现场检查发现底座间歇振颤，请检查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0058",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V014 供水切断阀",
+      "defect_description": "SYN-V014 现场检查发现关闭时阀杆卡顿，请安排处理",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0059",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M014 循环泵电机",
+      "defect_description": "SYN-M014 例行检查时冷却扇持续发出嗡鸣声，请核实",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0060",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I008 温度变送器",
+      "defect_description": "SYN-I008 现场观察到示值和对照仪表有固定偏差",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0061",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V006 旁路调节阀",
+      "defect_description": "  SYN-V006 现场检查发现阀杆移动不顺畅，请检查  ",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0062",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V003 旁路调节阀",
+      "defect_description": "SYN-V003 现场检查发现开阀时中途卡住，请安排处理_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0063",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E007 冷却器",
+      "defect_description": "SYN-E007 运行期间外层保温有缺口，建议复查",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0064",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P013 循环水泵",
+      "defect_description": "SYN-P013 运行期间泵轴附近有细小液滴，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0065",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I011 温度变送器",
+      "defect_description": "SYN-I011 当班人员发现仪表显示不稳定，建议复查_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0066",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M013 风机电机",
+      "defect_description": "SYN-M013 复查时电机轴向振动偏大。",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0067",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V012 旁路调节阀",
+      "defect_description": "SYN-V012 当班人员发现填料函外有水迹，请检查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0068",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E001 冷却器",
+      "defect_description": "SYN-E001 当班人员发现设备两侧压差持续走高，请安排处理",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0069",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V005 供水切断阀",
+      "defect_description": "SYN-V005 交班前行程中间停顿，请检查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0070",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E009 预热器",
+      "defect_description": "SYN-E009 交班前进出口压力差明显增大，请确认原因",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0071",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E002 换热器",
+      "defect_description": "SYN-E002 巡检时进出口温差偏小，请确认原因",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0072",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M009 输送机电机",
+      "defect_description": "SYN-M009 运行期间电机底脚抖动明显，请确认原因",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0073",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E012 预热器",
+      "defect_description": "SYN-E012 当班人员发现外层保温有缺口，请确认原因",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0074",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I002 温度变送器",
+      "defect_description": "SYN-I002 运行期间接收端没有数据，请确认原因",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0075",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V004 回水调节阀",
+      "defect_description": "SYN-V004 巡检时关闭时阀杆卡顿",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0076",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V004 回水调节阀",
+      "defect_description": "SYN-V004 巡检时关到底仍有介质通过，建议复查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0077",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I014 温度变送器",
+      "defect_description": "SYN-I014 例行检查时读数持续低于参考值，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0078",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P003 小型离心泵",
+      "defect_description": "SYN-P003 复查时泵轴附近有细小液滴，请确认原因_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0079",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M011 循环泵电机",
+      "defect_description": "SYN-M011 复查时机壳表面很热_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0080",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V010 回水调节阀",
+      "defect_description": "SYN-V010 运行期间阀杆根部有水珠。",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0081",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I001 压力变送器",
+      "defect_description": "SYN-I001 交班前现场屏幕不亮，建议复查",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0082",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E007 冷却器",
+      "defect_description": "SYN-E007 例行检查时压降高于平时。",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0083",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M001 风机电机",
+      "defect_description": "SYN-M001 运行期间风罩内有周期性敲击声",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0084",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P001 循环水泵",
+      "defect_description": "SYN-P001 运行期间泵端轴承过热。",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0085",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I013 压力变送器",
+      "defect_description": "SYN-I013 运行期间趋势值反复波动，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0086",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P012 小型离心泵",
+      "defect_description": "SYN-P012 巡检时轴承箱摸上去发烫",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0087",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M001 风机电机",
+      "defect_description": "SYN-M001 复查时电机启动后持续振颤，请检查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0088",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E002 换热器",
+      "defect_description": "SYN-E002 现场观察到压降高于平时，请确认原因",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0089",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I009 液位变送器",
+      "defect_description": "SYN-I009 现场观察到信号传到一半中断，请检查",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0090",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M013 风机电机",
+      "defect_description": "SYN-M013 现场观察到电机尾罩传来摩擦声",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0091",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M007 风机电机",
+      "defect_description": "SYN-M007 交班前按启动键电机不转。",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0092",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E005 换热器",
+      "defect_description": "SYN-E005 当班人员发现外包护板开裂",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0093",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V012 旁路调节阀",
+      "defect_description": "SYN-V012 当班人员发现开度指示与阀杆位置不符",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0094",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E014 换热器",
+      "defect_description": "SYN-E014 运行期间保温护板翘起",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0095",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I005 温度变送器",
+      "defect_description": "SYN-I005 运行期间显示数值短时突变",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0096",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P010 循环水泵",
+      "defect_description": "SYN-P010 巡检时底座间歇振颤。",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0097",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E009 预热器",
+      "defect_description": "SYN-E009 运行期间同等流量下换热量下降，请确认原因",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0098",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P007 循环水泵",
+      "defect_description": "SYN-P007 例行检查时轴承箱摸上去发烫，请安排处理",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0099",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P009 小型离心泵",
+      "defect_description": "SYN-P009 现场观察到轴承室温度持续走高，请检查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0100",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M005 循环泵电机",
+      "defect_description": "SYN-M005 运行期间电机表面温度上升快，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0101",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P004 循环水泵",
+      "defect_description": "SYN-P004 运行期间轴承位置传来尖响，请核实",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0102",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I015 液位变送器",
+      "defect_description": "SYN-I015 复查时显示数值短时突变，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0103",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P011 清水泵",
+      "defect_description": "SYN-P011 复查时轴端出现水珠_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0104",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M006 输送机电机",
+      "defect_description": "  SYN-M006 复查时电机启动后持续振颤，请确认原因  ",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0105",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M008 循环泵电机",
+      "defect_description": "SYN-M008 运行期间电机运行温度偏高，请安排处理",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0106",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I014 温度变送器",
+      "defect_description": "SYN-I014 交班前现场数值忽高忽低，请检查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0107",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P011 清水泵",
+      "defect_description": "SYN-P011 现场观察到泵脚能感觉到抖动，请检查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0108",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I012 液位变送器",
+      "defect_description": "SYN-I012 当班人员发现接收端没有数据",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0109",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P003 小型离心泵",
+      "defect_description": "SYN-P003 复查时泵壳晃动明显，请安排处理",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0110",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I014 温度变送器",
+      "defect_description": "SYN-I014 现场检查发现液晶面板无显示",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0111",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E005 换热器",
+      "defect_description": "SYN-E005 复查时换热温差逐渐缩小，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0112",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V008 供水切断阀",
+      "defect_description": "SYN-V008 当班人员发现阀杆周围出现湿痕，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0113",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M015 输送机电机",
+      "defect_description": "SYN-M015 交班前电机机座晃动，建议复查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0114",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I012 液位变送器",
+      "defect_description": "SYN-I012 复查时显示值与校准值偏差大",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0115",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P002 清水泵",
+      "defect_description": "SYN-P002 交班前轴承箱摸上去发烫，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0116",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M001 风机电机",
+      "defect_description": "SYN-M001 复查时机壳表面很热",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0117",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E012 预热器",
+      "defect_description": "SYN-E012 当班人员发现压降高于平时，请核实",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0118",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V005 供水切断阀",
+      "defect_description": "SYN-V005 例行检查时阀位反馈滞后于行程，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0119",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V008 供水切断阀",
+      "defect_description": "SYN-V008 复查时开阀时中途卡住，请核实",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0120",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I012 液位变送器",
+      "defect_description": "SYN-I012 巡检时读数来回跳动，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0121",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I001 压力变送器",
+      "defect_description": "SYN-I001 运行期间上位机未收到采集值，请核实",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0122",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E009 预热器",
+      "defect_description": "SYN-E009 运行期间保温护板翘起。",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0123",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P009 小型离心泵",
+      "defect_description": "SYN-P009 巡检时轴承位置传来尖响，请确认原因",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0124",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M006 输送机电机",
+      "defect_description": "  SYN-M006 交班前风罩内有周期性敲击声，建议复查  ",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0125",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M006 输送机电机",
+      "defect_description": "  SYN-M006 当班人员发现机壳表面很热，请检查  ",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0126",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P010 循环水泵",
+      "defect_description": "SYN-P010 运行期间密封压盖下面有水迹，请检查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0127",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I002 温度变送器",
+      "defect_description": "SYN-I002 现场检查发现显示值与校准值偏差大，请核实",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0128",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V012 旁路调节阀",
+      "defect_description": "SYN-V012 巡检时阀门关闭后下游压力继续升高，建议复查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0129",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P006 小型离心泵",
+      "defect_description": "  SYN-P006 例行检查时轴承箱内发出杂音。  ",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0130",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V011 供水切断阀",
+      "defect_description": "SYN-V011 当班人员发现阀杆移动不顺畅，建议复查_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0131",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E004 冷却器",
+      "defect_description": "SYN-E004 交班前同等流量下换热量下降。",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0132",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I009 液位变送器",
+      "defect_description": "SYN-I009 交班前读数持续低于参考值，请检查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0133",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V009 旁路调节阀",
+      "defect_description": "SYN-V009 复查时关闭时阀杆卡顿，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0134",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V002 供水切断阀",
+      "defect_description": "SYN-V002 复查时启闭过程有明显阻力。",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0135",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I007 压力变送器",
+      "defect_description": "SYN-I007 当班人员发现显示值与校准值偏差大，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0136",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I003 液位变送器",
+      "defect_description": "SYN-I003 当班人员发现远端收不到信号，请核实_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0137",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V006 旁路调节阀",
+      "defect_description": "  SYN-V006 例行检查时阀位为零时出口仍在出水，建议复查  ",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0138",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E008 换热器",
+      "defect_description": "SYN-E008 运行期间入口法兰有水滴，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0139",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I007 压力变送器",
+      "defect_description": "SYN-I007 现场观察到表头显示区一片黑，建议复查",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0140",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M012 输送机电机",
+      "defect_description": "SYN-M012 运行期间按启动键电机不转，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0141",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E005 换热器",
+      "defect_description": "SYN-E005 复查时法兰连接面潮湿。",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0142",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M003 输送机电机",
+      "defect_description": "SYN-M003 例行检查时电机尾罩传来摩擦声。",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0143",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E001 冷却器",
+      "defect_description": "SYN-E001 例行检查时筒体保温层局部脱落，请安排处理",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0144",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I007 压力变送器",
+      "defect_description": "SYN-I007 现场检查发现读数来回跳动，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0145",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P006 小型离心泵",
+      "defect_description": "  SYN-P006 巡检时泵脚能感觉到抖动，请确认原因  ",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0146",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M015 输送机电机",
+      "defect_description": "SYN-M015 巡检时启动命令发出后转子不动",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0147",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I008 温度变送器",
+      "defect_description": "SYN-I008 当班人员发现趋势值反复波动。",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0148",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E008 换热器",
+      "defect_description": "SYN-E008 现场检查发现流量不变时阻力升高，建议复查",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0149",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M015 输送机电机",
+      "defect_description": "SYN-M015 例行检查时风扇转动时有刮擦声",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0150",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V013 回水调节阀",
+      "defect_description": "SYN-V013 复查时实际开度与反馈信号有偏差，请检查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0151",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I009 液位变送器",
+      "defect_description": "SYN-I009 当班人员发现现场数值忽高忽低，请确认原因",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0152",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E003 预热器",
+      "defect_description": "SYN-E003 现场观察到保温材料外露，请核实",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0153",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M003 输送机电机",
+      "defect_description": "SYN-M003 运行期间收到启动信号后仍静止，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0154",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E009 预热器",
+      "defect_description": "SYN-E009 现场检查发现法兰接缝处有水迹，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0155",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V010 回水调节阀",
+      "defect_description": "SYN-V010 例行检查时全关后出口还有水流，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0156",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E012 预热器",
+      "defect_description": "SYN-E012 运行期间进出口温差偏小，建议复查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0157",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M009 输送机电机",
+      "defect_description": "SYN-M009 现场检查发现冷却扇持续发出嗡鸣声，请核实",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0158",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E006 预热器",
+      "defect_description": "  SYN-E006 现场观察到设备两侧压差持续走高  ",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0159",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P014 清水泵",
+      "defect_description": "SYN-P014 复查时传动端密封面潮湿，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0160",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E011 换热器",
+      "defect_description": "SYN-E011 例行检查时入口垫片下方有液滴，请确认原因_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0161",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M004 风机电机",
+      "defect_description": "SYN-M004 例行检查时电机外壳发烫，请安排处理",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0162",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I015 液位变送器",
+      "defect_description": "SYN-I015 现场检查发现就地屏幕没有显示，建议复查",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0163",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P010 循环水泵",
+      "defect_description": "SYN-P010 现场检查发现轴承座温升偏快，建议复查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0164",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M009 输送机电机",
+      "defect_description": "SYN-M009 交班前电机外壳发烫，请检查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0165",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V001 回水调节阀",
+      "defect_description": "SYN-V001 现场检查发现阀杆移动不顺畅，请安排处理",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0166",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E011 换热器",
+      "defect_description": "SYN-E011 当班人员发现设备两侧压差持续走高，建议复查_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0167",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E010 冷却器",
+      "defect_description": "SYN-E010 交班前法兰连接面潮湿。",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0168",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P003 小型离心泵",
+      "defect_description": "SYN-P003 复查时轴承转动时有咔嗒声，请安排处理_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0169",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E011 换热器",
+      "defect_description": "SYN-E011 巡检时筒体保温层局部脱落，请安排处理",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0170",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P013 循环水泵",
+      "defect_description": "SYN-P013 复查时轴承转动时有咔嗒声，建议复查",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0171",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I006 液位变送器",
+      "defect_description": "  SYN-I006 当班人员发现上位机未收到采集值，请确认原因  ",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0172",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P005 清水泵",
+      "defect_description": "SYN-P005 交班前轴承座附近噪声增大，请核实",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0173",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M008 循环泵电机",
+      "defect_description": "SYN-M008 复查时电机尾罩传来摩擦声，请安排处理",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0174",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P014 清水泵",
+      "defect_description": "SYN-P014 现场检查发现轴承位置传来尖响，请核实",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0175",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M005 循环泵电机",
+      "defect_description": "SYN-M005 巡检时风扇转动时有刮擦声",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0176",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P002 清水泵",
+      "defect_description": "SYN-P002 运行期间驱动端有沙沙声",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0177",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M012 输送机电机",
+      "defect_description": "SYN-M012 复查时电机外壁过热，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0178",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I006 液位变送器",
+      "defect_description": "  SYN-I006 运行期间本地指示与标准表对不上，建议复查  ",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0179",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M002 循环泵电机",
+      "defect_description": "SYN-M002 当班人员发现机座振动变大。",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0180",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P013 循环水泵",
+      "defect_description": "SYN-P013 复查时轴承测点温度偏高",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0181",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I013 压力变送器",
+      "defect_description": "SYN-I013 当班人员发现远端收不到信号，建议复查",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0182",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P012 小型离心泵",
+      "defect_description": "SYN-P012 现场观察到机体运行时摆动，建议复查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0183",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V013 回水调节阀",
+      "defect_description": "SYN-V013 现场观察到阀关到位后下游仍有流量，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0184",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V002 供水切断阀",
+      "defect_description": "SYN-V002 现场检查发现开度指示与阀杆位置不符，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0185",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P014 清水泵",
+      "defect_description": "SYN-P014 例行检查时泵体振动偏大，请核实",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0186",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M010 风机电机",
+      "defect_description": "SYN-M010 复查时风扇转动时有刮擦声，请安排处理",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0187",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I014 温度变送器",
+      "defect_description": "SYN-I014 当班人员发现信号传到一半中断，请检查",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0188",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I005 温度变送器",
+      "defect_description": "SYN-I005 现场检查发现就地屏幕没有显示，请核实",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0189",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E012 预热器",
+      "defect_description": "SYN-E012 当班人员发现进口法兰边缘向外渗水，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0190",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P002 清水泵",
+      "defect_description": "SYN-P002 交班前轴封位置往外渗水，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0191",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E015 预热器",
+      "defect_description": "SYN-E015 交班前入口压力增加而出口压力下降，建议复查",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0192",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M012 输送机电机",
+      "defect_description": "SYN-M012 现场观察到尾部风扇噪声变大，建议复查",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0193",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V007 回水调节阀",
+      "defect_description": "SYN-V007 交班前启闭过程有明显阻力，请安排处理",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0194",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P011 清水泵",
+      "defect_description": "SYN-P011 复查时泵端轴承过热",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0195",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I006 液位变送器",
+      "defect_description": "  SYN-I006 巡检时现场屏幕不亮，请核实  ",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0196",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M010 风机电机",
+      "defect_description": "SYN-M010 交班前电机机座晃动，建议复查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0197",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I004 压力变送器",
+      "defect_description": "SYN-I004 交班前信号传到一半中断。",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0198",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M015 输送机电机",
+      "defect_description": "SYN-M015 例行检查时电机表面温度上升快",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0199",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M011 循环泵电机",
+      "defect_description": "SYN-M011 交班前电机启动后持续振颤_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0200",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E015 预热器",
+      "defect_description": "SYN-E015 现场检查发现换热温差逐渐缩小，请检查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0201",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M003 输送机电机",
+      "defect_description": "SYN-M003 巡检时电机运行温度偏高，建议复查_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0202",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M003 输送机电机",
+      "defect_description": "SYN-M003 现场检查发现电机轴向振动偏大_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0203",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I001 压力变送器",
+      "defect_description": "SYN-I001 当班人员发现仪表显示不稳定",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0204",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P015 小型离心泵",
+      "defect_description": "SYN-P015 巡检时轴承座附近噪声增大，建议复查",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0205",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V009 旁路调节阀",
+      "defect_description": "SYN-V009 现场观察到就地开度与远传值不一致，请检查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0206",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E010 冷却器",
+      "defect_description": "SYN-E010 运行期间外包护板开裂，请核实",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0207",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V014 供水切断阀",
+      "defect_description": "SYN-V014 巡检时阀杆密封处有液滴，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0208",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V002 供水切断阀",
+      "defect_description": "SYN-V002 巡检时填料函外有水迹，请检查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0209",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V014 供水切断阀",
+      "defect_description": "SYN-V014 现场观察到关到底仍有介质通过，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0210",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I007 压力变送器",
+      "defect_description": "SYN-I007 巡检时接收端没有数据，请核实",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0211",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V003 旁路调节阀",
+      "defect_description": "SYN-V003 例行检查时实际开度与反馈信号有偏差，请核实",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0212",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M005 循环泵电机",
+      "defect_description": "SYN-M005 复查时启动命令发出后转子不动，请核实",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0213",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I005 温度变送器",
+      "defect_description": "SYN-I005 现场检查发现现场示值比参考表高，请确认原因",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0214",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V010 回水调节阀",
+      "defect_description": "SYN-V010 运行期间行程中间停顿，请核实",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0215",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M013 风机电机",
+      "defect_description": "SYN-M013 例行检查时电机运行温度偏高，建议复查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0216",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P001 循环水泵",
+      "defect_description": "SYN-P001 例行检查时轴承箱内发出杂音，请确认原因",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0217",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V010 回水调节阀",
+      "defect_description": "SYN-V010 现场检查发现阀位反馈滞后于行程，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0218",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E001 冷却器",
+      "defect_description": "SYN-E001 现场观察到冷却效果下降，请确认原因",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0219",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M008 循环泵电机",
+      "defect_description": "SYN-M008 当班人员发现电机轴向振动偏大。",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0220",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I010 压力变送器",
+      "defect_description": "SYN-I010 运行期间显示数值短时突变，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0221",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V001 回水调节阀",
+      "defect_description": "SYN-V001 现场观察到阀位为零时出口仍在出水，请检查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0222",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I003 液位变送器",
+      "defect_description": "SYN-I003 运行期间显示面板黑屏",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0223",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M002 循环泵电机",
+      "defect_description": "SYN-M002 当班人员发现按启动键电机不转，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0224",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P015 小型离心泵",
+      "defect_description": "SYN-P015 现场观察到底座间歇振颤，建议复查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0225",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I004 压力变送器",
+      "defect_description": "SYN-I004 当班人员发现液晶面板无显示，请检查",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0226",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E010 冷却器",
+      "defect_description": "SYN-E010 例行检查时换热温差逐渐缩小，请安排处理",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0227",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V003 旁路调节阀",
+      "defect_description": "SYN-V003 复查时阀关到位后下游仍有流量，建议复查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0228",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M002 循环泵电机",
+      "defect_description": "SYN-M002 交班前尾部风扇噪声变大。",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0229",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P007 循环水泵",
+      "defect_description": "SYN-P007 当班人员发现机体运行时摆动，请检查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0230",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P008 清水泵",
+      "defect_description": "SYN-P008 当班人员发现泵壳晃动明显，请检查",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0231",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I010 压力变送器",
+      "defect_description": "SYN-I010 当班人员发现就地屏幕没有显示，请确认原因",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0232",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E006 预热器",
+      "defect_description": "  SYN-E006 交班前入口垫片下方有液滴，请核实  ",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0233",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I001 压力变送器",
+      "defect_description": "SYN-I001 巡检时本地指示与标准表对不上。",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0234",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P015 小型离心泵",
+      "defect_description": "SYN-P015 例行检查时轴承座温升偏快。",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0235",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E004 冷却器",
+      "defect_description": "SYN-E004 当班人员发现保温护板翘起，请安排处理",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0236",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E003 预热器",
+      "defect_description": "SYN-E003 巡检时流量不变时阻力升高，建议复查_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0237",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M004 风机电机",
+      "defect_description": "SYN-M004 现场观察到冷却扇持续发出嗡鸣声",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0238",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M005 循环泵电机",
+      "defect_description": "SYN-M005 巡检时电机机座晃动，请确认原因",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0239",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I008 温度变送器",
+      "defect_description": "SYN-I008 巡检时显示面板黑屏，建议复查",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0240",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I013 压力变送器",
+      "defect_description": "SYN-I013 交班前示值和对照仪表有固定偏差，请核实",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0241",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P005 清水泵",
+      "defect_description": "SYN-P005 当班人员发现密封压盖下面有水迹，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0242",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M010 风机电机",
+      "defect_description": "SYN-M010 例行检查时电机表面温度上升快，请安排处理",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0243",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E004 冷却器",
+      "defect_description": "SYN-E004 复查时进出口压力差明显增大。",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0244",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I008 温度变送器",
+      "defect_description": "SYN-I008 运行期间远端收不到信号，建议复查",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0245",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E006 预热器",
+      "defect_description": "  SYN-E006 现场检查发现冷却效果下降  ",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0246",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E010 冷却器",
+      "defect_description": "SYN-E010 交班前入口压力增加而出口压力下降，请安排处理",
+      "defect_phenomenon": "流动问题",
+      "defect_phenomenon_concrete": "压差增大"
+    },
+    {
+      "defect_id": "SYN-S0247",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P006 小型离心泵",
+      "defect_description": "  SYN-P006 巡检时轴端出现水珠  ",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0248",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M007 风机电机",
+      "defect_description": "SYN-M007 巡检时机座振动变大，请安排处理",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "电机振动"
+    },
+    {
+      "defect_id": "SYN-S0249",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E007 冷却器",
+      "defect_description": "SYN-E007 交班前进口法兰边缘向外渗水，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0250",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I013 压力变送器",
+      "defect_description": "SYN-I013 现场检查发现显示面板黑屏，建议复查",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0251",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V001 回水调节阀",
+      "defect_description": "SYN-V001 复查时阀位指示偏高",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0252",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E004 冷却器",
+      "defect_description": "SYN-E004 例行检查时法兰接缝处有水迹，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0253",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M001 风机电机",
+      "defect_description": "SYN-M001 例行检查时电机启动没有响应，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0254",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I009 液位变送器",
+      "defect_description": "SYN-I009 现场检查发现液晶面板无显示。",
+      "defect_phenomenon": "显示问题",
+      "defect_phenomenon_concrete": "显示屏黑屏"
+    },
+    {
+      "defect_id": "SYN-S0255",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I011 温度变送器",
+      "defect_description": "SYN-I011 现场检查发现上位机未收到采集值。_新回复:合成附注，供清洗演示",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0256",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I004 压力变送器",
+      "defect_description": "SYN-I004 交班前现场数值忽高忽低。",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0257",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E013 冷却器",
+      "defect_description": "SYN-E013 现场检查发现保温材料外露，请核实",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0258",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E015 预热器",
+      "defect_description": "SYN-E015 当班人员发现法兰连接面潮湿，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0259",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M007 风机电机",
+      "defect_description": "SYN-M007 例行检查时电机外壁过热，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0260",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M011 循环泵电机",
+      "defect_description": "SYN-M011 交班前风罩内有周期性敲击声，请核实",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0261",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P004 循环水泵",
+      "defect_description": "SYN-P004 复查时传动端密封面潮湿，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0262",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M004 风机电机",
+      "defect_description": "SYN-M004 当班人员发现合闸后电机未启动，请确认原因",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0263",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P003 小型离心泵",
+      "defect_description": "SYN-P003 运行期间轴承测点温度偏高，请检查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0264",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P007 循环水泵",
+      "defect_description": "SYN-P007 现场检查发现轴封位置往外渗水。",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0265",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V001 回水调节阀",
+      "defect_description": "SYN-V001 交班前压盖处缓慢渗水，请确认原因",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0266",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V007 回水调节阀",
+      "defect_description": "SYN-V007 现场检查发现阀门关闭后下游压力继续升高，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0267",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V008 供水切断阀",
+      "defect_description": "SYN-V008 现场观察到实际开度与反馈信号有偏差，请安排处理",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0268",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V008 供水切断阀",
+      "defect_description": "SYN-V008 现场检查发现阀关到位后下游仍有流量，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0269",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I004 压力变送器",
+      "defect_description": "SYN-I004 复查时读数持续低于参考值",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0270",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E013 冷却器",
+      "defect_description": "SYN-E013 复查时入口法兰有水滴，请检查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0271",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M008 循环泵电机",
+      "defect_description": "SYN-M008 例行检查时收到启动信号后仍静止，请检查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0272",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P009 小型离心泵",
+      "defect_description": "SYN-P009 交班前泵体振动偏大，请确认原因",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0273",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P008 清水泵",
+      "defect_description": "SYN-P008 现场观察到轴承转动时有咔嗒声，请安排处理",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "轴承异响"
+    },
+    {
+      "defect_id": "SYN-S0274",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P005 清水泵",
+      "defect_description": "SYN-P005 当班人员发现轴承座温升偏快。",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0275",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M014 循环泵电机",
+      "defect_description": "SYN-M014 现场检查发现合闸后电机未启动，建议复查",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    },
+    {
+      "defect_id": "SYN-S0276",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M007 风机电机",
+      "defect_description": "SYN-M007 交班前尾部风扇噪声变大，建议复查",
+      "defect_phenomenon": "声音问题",
+      "defect_phenomenon_concrete": "风扇异响"
+    },
+    {
+      "defect_id": "SYN-S0277",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P009 小型离心泵",
+      "defect_description": "SYN-P009 例行检查时传动端密封面潮湿，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0278",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I002 温度变送器",
+      "defect_description": "SYN-I002 现场检查发现读数来回跳动，建议复查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0279",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V015 旁路调节阀",
+      "defect_description": "SYN-V015 运行期间行程中间停顿",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "阀杆卡涩"
+    },
+    {
+      "defect_id": "SYN-S0280",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E002 换热器",
+      "defect_description": "SYN-E002 交班前进口法兰边缘向外渗水",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "法兰渗液"
+    },
+    {
+      "defect_id": "SYN-S0281",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V007 回水调节阀",
+      "defect_description": "SYN-V007 当班人员发现填料函外有水迹。",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0282",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V006 旁路调节阀",
+      "defect_description": "  SYN-V006 当班人员发现阀位指示偏高，建议复查  ",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0283",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V014 供水切断阀",
+      "defect_description": "SYN-V014 巡检时就地开度与远传值不一致，建议复查",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "阀位反馈偏差"
+    },
+    {
+      "defect_id": "SYN-S0284",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I011 温度变送器",
+      "defect_description": "SYN-I011 当班人员发现本地指示与标准表对不上。",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0285",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I005 温度变送器",
+      "defect_description": "SYN-I005 例行检查时仪表输出突然中断，请检查",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0286",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P004 循环水泵",
+      "defect_description": "SYN-P004 现场观察到泵体振动偏大，请核实",
+      "defect_phenomenon": "运行不稳",
+      "defect_phenomenon_concrete": "泵体振动"
+    },
+    {
+      "defect_id": "SYN-S0287",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E008 换热器",
+      "defect_description": "SYN-E008 运行期间保温材料外露，请安排处理",
+      "defect_phenomenon": "外观问题",
+      "defect_phenomenon_concrete": "保温层破损"
+    },
+    {
+      "defect_id": "SYN-S0288",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V004 回水调节阀",
+      "defect_description": "SYN-V004 现场检查发现阀杆密封处有液滴，请检查",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0289",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I015 液位变送器",
+      "defect_description": "SYN-I015 运行期间仪表输出突然中断，请检查",
+      "defect_phenomenon": "通信问题",
+      "defect_phenomenon_concrete": "信号中断"
+    },
+    {
+      "defect_id": "SYN-S0290",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E008 换热器",
+      "defect_description": "SYN-E008 复查时出口温度未达到要求，请检查",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0291",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E011 换热器",
+      "defect_description": "SYN-E011 运行期间冷却效果下降，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0292",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P001 循环水泵",
+      "defect_description": "SYN-P001 例行检查时轴端出现水珠，请核实",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "轴封渗液"
+    },
+    {
+      "defect_id": "SYN-S0293",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I003 液位变送器",
+      "defect_description": "SYN-I003 复查时趋势值反复波动_新回复：合成附注，供清洗演示",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "读数波动"
+    },
+    {
+      "defect_id": "SYN-S0294",
+      "equipment_specialty": "机泵",
+      "equipment_description": "SYN-P008 清水泵",
+      "defect_description": "SYN-P008 当班人员发现轴承测点温度偏高，请确认原因",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "轴承升温"
+    },
+    {
+      "defect_id": "SYN-S0295",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M014 循环泵电机",
+      "defect_description": "SYN-M014 交班前电机外壳发烫。",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "电机过热"
+    },
+    {
+      "defect_id": "SYN-S0296",
+      "equipment_specialty": "静设备",
+      "equipment_description": "SYN-E003 预热器",
+      "defect_description": "SYN-E003 交班前出口温度未达到要求，请核实",
+      "defect_phenomenon": "温度问题",
+      "defect_phenomenon_concrete": "换热能力下降"
+    },
+    {
+      "defect_id": "SYN-S0297",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V005 供水切断阀",
+      "defect_description": "SYN-V005 现场观察到阀杆根部有水珠",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀杆渗液"
+    },
+    {
+      "defect_id": "SYN-S0298",
+      "equipment_specialty": "阀门",
+      "equipment_description": "SYN-V011 供水切断阀",
+      "defect_description": "SYN-V011 巡检时阀位为零时出口仍在出水，请安排处理",
+      "defect_phenomenon": "密封问题",
+      "defect_phenomenon_concrete": "阀座内通"
+    },
+    {
+      "defect_id": "SYN-S0299",
+      "equipment_specialty": "仪表",
+      "equipment_description": "SYN-I010 压力变送器",
+      "defect_description": "SYN-I010 当班人员发现现场示值比参考表高，请核实",
+      "defect_phenomenon": "示值问题",
+      "defect_phenomenon_concrete": "示值偏差"
+    },
+    {
+      "defect_id": "SYN-S0300",
+      "equipment_specialty": "电气",
+      "equipment_description": "SYN-M006 输送机电机",
+      "defect_description": "  SYN-M006 交班前电机启动没有响应  ",
+      "defect_phenomenon": "动作问题",
+      "defect_phenomenon_concrete": "电机无法启动"
+    }
+  ]
+}

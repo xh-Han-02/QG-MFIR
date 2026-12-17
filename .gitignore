@@ -1,0 +1,14 @@
+# Keep the publication snapshot limited to the reviewed public files.
+# New files must be explicitly allowed here before they can be staged.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/core.py
+!/prepare.py
+!/run.py
+!/examples/
+!/examples/dictionary.txt
+!/examples/historical.json
+!/examples/later.json
+!/LICENSE
